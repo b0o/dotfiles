@@ -2,6 +2,9 @@
 
 Maddison's dotfiles, managed with [Nix](https://nixos.org/)
 
+> [!NOTE]
+> As my dotfiles has grown to encompass more of my personal infra, I've decided to keep future development private as a mild security precaution. As of November 2026, the current incarnation is dramatically different from what's included here, but I'll keep this repo around for posterity. Feel free to ping me if you have any questions!
+
 ![Screenshot](https://github.com/user-attachments/assets/a7873a70-4b90-4e92-a11c-f262d9653f29)
 
 ## Overview
@@ -13,11 +16,6 @@ Maddison's dotfiles, managed with [Nix](https://nixos.org/)
 - Editor: [Neovim](https://neovim.io/)
 - Colorscheme: [Lavi](https://github.com/b0o/lavi.nvim)
 - Font: [Pragmasevka Nerd Font](https://github.com/shytikov/pragmasevka)
-- Stats:
-  - 25,000+ lines of code across 200+ files
-  - 14,000+ lines of Neovim config (Lua)
-  - 6,000+ lines of Nushell config
-  - In development since 2015, 1,350+ commits since 2018
 
 ## Structure
 
